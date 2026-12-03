@@ -33,7 +33,7 @@ public class DifferentialSorting{
 
             if (sorted) {
                 out.append("0\n");
-            } else if (a[n - 2] > a[n - 1] || a[n - 1] > a[n] || a[n] < 0) {
+            } else if (a[n - 2] > a[n - 1] || a[n - 1] < 0) {
                 out.append("-1\n");
             } else {
                 out.append(n - 2).append('\n');
